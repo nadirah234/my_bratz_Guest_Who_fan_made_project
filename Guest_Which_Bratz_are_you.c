@@ -25,13 +25,13 @@ int main(void)
         printf("First question:\n");
         break;
     case 'n' :
-        printf("I will give you more time.\n");//try and fine an end lin of code
+        printf("I will give you more time.\n");
         return 0;
     default :
         printf("Please use either y for yes or n for no.\n");
         return 0;
    }
-
+// ask the first set of questions that are to do with Bratz Character Sasha
    printf("Q1 Do you like to groove to the beat?\n");
    scanf(" %c", &useranswers);
    switch(useranswers)
@@ -56,7 +56,7 @@ int main(void)
      case 'n':
          printf("That means your not Sasha.\n");
          break;
-
+// Ask questions that are to do with the Bratz character Cloe
     }
 
     printf("Q3: You must love sports right?\n");
@@ -81,8 +81,8 @@ int main(void)
           return 0;
        case 'n':
           printf("Dang it I thought you might be Cloe.\n");
-    }
-   printf("Q5: How about fashion. Do you like Fashion?\n");
+    } // Ask questions that are to do with the Bratz character Jade
+   printf("Q5: How about fashion? Do you like Fashion?\n");
    scanf(" %c", &useranswers);
 
      switch(useranswers)
@@ -106,7 +106,7 @@ int main(void)
         case 'n':
             printf("I think I know who you are now.\n");
             break;
-      }
+      } // Ask questions that are to do with the Bratz character Yasmin
       printf("Q7: Are you into singing and do you like music?\n");
       scanf(" %c", &useranswers);
 
@@ -130,7 +130,7 @@ int main(void)
         case 'n':
             printf("who are you?\n");
             break;
-      }
+      } // question that leads to user input name
       printf("Your name?");
       scanf(" %s", name);
       printf("Ohh Hi %s\nHow could I have forgotten your the new 5th member of Bratz!\n", name);
